@@ -16,7 +16,7 @@ git clone https://github.com/deepeshmlgupta/To-Do.git
 
 2. Build the app
 ```
-docker build -t notes-app .
+docker build -t notes-app:latest .
 ```
 
 3. Run the app
